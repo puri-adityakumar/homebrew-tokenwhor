@@ -7,14 +7,14 @@ class Tokenwhor < Formula
   on_macos do
     on_arm do
       url "https://github.com/puri-adityakumar/tokenwhor/releases/download/v#{version}/tokenwhor-cli-macos-arm64.tar.gz"
-      sha256 "6bee876bf614eef814f6a73a6c000a8bc6fd630333ad220e0ece59e8382abf9d"
+      sha256 "09619f4923c00c339ba9608cebad5e40053ecf5212f27b90dddb02ca8c16348a"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/puri-adityakumar/tokenwhor/releases/download/v#{version}/tokenwhor-cli-linux-x86_64.tar.gz"
-      sha256 "f6050ddaa3e38c2f2404e07d9df25153ded2c61b21ad7d7c9c1228daa63d24ca"
+      sha256 "41c74ab4293d2e046266eb89365b89dd4642cd47d227f242b2e84fba2b755e2a"
     end
   end
 

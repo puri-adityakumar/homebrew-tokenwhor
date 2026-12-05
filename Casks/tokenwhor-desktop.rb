@@ -1,6 +1,6 @@
 cask "tokenwhor-desktop" do
   version "0.1.0"
-  sha256 "3f79d93e1bc3bb32cca82519180272a93c23f6f8a628c153b7ac340dc9e68c1d"
+  sha256 "fe0a103ecdc1aaf576186dfd1e5426031f254334abdecb3525980243556fe54a"
 
   url "https://github.com/puri-adityakumar/tokenwhor/releases/download/v#{version}/Tokenwhor-macos-arm64.zip"
   name "Tokenwhor"
